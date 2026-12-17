@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .productos{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: space-between;
+            padding: 2rem;
+        }
+        .producto{
+            flex: 1 1 250px;
+            max-width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+        }
+        .producto img{
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .producto .precio{
+            font-weight: bold;
+            color: #2c7a7b;
+        }
+        .producto button{
+            margin-top: auto;
+            padding: .5rem 1rem;
+            border: none;
+            background: #2c7a7b;
+            color: #fff;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <section class="catalogo">
+        <h2>Nuestros productos</h2>
+        <div class="productos">
+            <article class="producto">
+                <img src="img/teclado.webp" alt="teclado para pc">
+                <h3>Teclado</h3>
+                <p class="precio">49,99€</p>
+                <button>Comprar</button>
+            </article>
+            <article class="producto">
+                <img src="img/raton.jpg" alt="Raton para un pc">
+                <h3>Ratón</h3>
+                <p class="precio">23,99€</p>
+                <button>Comprar</button>
+            </article>
+            <article class="producto">
+                <img src="img/monitor.jpg" alt="monitor">
+                <h3>Monitor</h3>
+                <p class="precio">199,99€</p>
+                <button>Comprar</button>
+            </article>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilos de tradicion / catálogo</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f3e9;
+            color: #333333;
+        }
+        header {
+            background-color: #591e2c;
+            color: #e8c88b;
+            text-align: center;
+            padding: 30px;
+        }
+        header img {
+            width: 100px;
+        }
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            margin: 10px;
+            letter-spacing: 3px;
+        }
+        header p {
+            font-style: italic;
+        }
+        nav {
+            background-color: #39131d;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #e8c88b;
+            text-decoration: none;
+            padding: 18px 25px;
+        }
+        nav a:hover {
+            background-color: #591e2c;
+            color: white;
+        }
+        main {
+            padding: 40px 20px;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            color: #591e2c;
+            text-align: center;
+            font-size: 35px;
+        }
+        .introduccion {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            max-width: 900px;
+            margin: auto;
+            border-spacing: 25px;
+            table-layout: fixed;
+        }
+        td {
+            width: 50%;
+            background-color: white;
+            border: 1px solid #d9c8a5;
+            border-top: 4px solid #b89755;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            vertical-align: top;
+            box-shadow: 0 4px 10px #00000015;
+        }
+        td:hover {
+            background-color: #fdfaf4;
+        }
+        figure {
+            margin: 0;
+        }
+
+        figure img {
+            width: 250px;
+            max-width: 100%;
+            height: 200px;
+            object-fit: contain;
+        }
+        figcaption {
+            font-size: 20px;
+            font-weight: bold;
+            color: #591e2c;
+            margin-top: 15px;
+        }
+        td p {
+            line-height: 1.6;
+        }
+        h3 {
+            color: #591e2c;
+            font-size: 28px;
+        }
+        footer {
+            background-color: #39131d;
+            color: #e8c88b;
+            text-align: center;
+            padding: 25px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagenes/logo.png" alt="Logo de la empresa">
+        <h1>HILOS DE TRADICIÓN</h1>
+        <p>El arte de bordar nuestra historia</p>
+    </header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="catalogo.html">Catálogo</a>
+    </nav>
+    <main>
+        <h2>Nuestro catálogo</h2>
+        <p class="introduccion">
+            Descubre nuestros productos especializados
+            en el arte del bordado de los mantos de los
+            Caballos del Vino.
+        </p>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <figure>
+                            <img src="imagenes/bobina_hilo.webp" alt="Bobina de hilo de bordar">
+                            <figcaption>
+                                Bobina de hilo
+                            </figcaption>
+                        </figure>
+                        <p>
+                            Hilo de alta calidad disponible
+                            en diferentes colores, ideal
+                            para el bordado de mantos.
+                        </p>
+                        <h3>4,50 €</h3>
+                    </td>
+                    <td>
+                        <figure>
+                            <img src="imagenes/agujas_bordado.webp" alt="Aguja de bordado">
+                            <figcaption>
+                                Aguja de bordado
+                            </figcaption>
+                        </figure>
+                        <p>
+                            Aguja especializada para realizar
+                            bordados con precisión y conseguir
+                            acabados detallados.
+                        </p>
+                        <h3>1,50 €</h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <figure>
+                            <img src="imagenes/canutillo_oro.jpg" alt="Canutillo francés dorado">
+                            <figcaption>
+                                Canutillo dorado
+                            </figcaption>
+                        </figure>
+                        <p>
+                            Material decorativo para realizar
+                            bordados en oro y aportar elegancia
+                            a los mantos.
+                        </p>
+                        <h3>6,95 €</h3>
+                    </td>
+                    <td>
+                        <figure>
+                            <img src="imagenes/tijeras.jpg" alt="Tijeras de bordado">
+                            <figcaption>
+                                Tijeras de bordado
+                            </figcaption>
+                        </figure>
+                        <p>
+                            Tijeras de precisión diseñadas
+                            para cortar hilos y realizar
+                            trabajos de bordado.
+                        </p>
+                        <h3>8,50 €</h3>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>
+        <p>Hilos de Tradición | Caravaca de la Cruz, Murcia</p>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

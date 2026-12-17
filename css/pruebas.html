@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 100px;
+        }
+        .rojo{
+            color: red;
+        }
+        .negrita{
+            font-weight: bold;
+        }
+       a:hover{
+        text-decoration: overline;
+       }
+       a:visited{
+        background-image: url(img/estatua_caballistas1.jpg);
+        text-decoration: line-through;
+       }
+       input:focus{
+        border: 5px solid blue;
+       }
+       p.negrita::first-letter{
+        font-weight: bold;
+        font-size: 5em;
+        color: lightseagreen;
+       }
+       li.menu{
+        display: inline-block;
+       }
+       li.flor{
+            list-style-image: url(img/flor.jpg);
+       }
+       li.pajaro{
+        list-style-image: url(img/pajaro.webp);
+       }
+       li.arbol{
+        list-style-image: url(img/arbol.jpg);
+       }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200.800&display=swap" rel="s">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li class="menu"><a href="imagenescss.html">MENÚ 1</a></li>
+                <li class="menu"><a href="imagenescss.html">MENÚ 2</a></li>
+                <li class="menu"><a href="imagenescss.htmlf">MENÚ 3</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1>ESTE ES EL ENCABEZADO MÁS GRANDE</h1>
+    <ul>
+        <li class="flor">flor</li>
+        <li class="pajaro">pájaro</li>
+        <li class="arbol">árbol</li>
+    </ul>
+    <p class="rojo negrita">
+        Esto está en rojo y en negrita
+    </p>
+    <p>
+        <a href="https://www.google.com">Una web tecnológica</a>
+    </p>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="fecha">Fecha:</label>
+        <input type="date" name="fecha" id="fecha">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" name="correo" id="correo">
+    </form>
+
+    <div style="height: 200px; border: 1px solid black;">
+        <div style="height: 50vh; border: 1px solid red;">
+
+        </div>
+    </div>
+
+</body>
+</html>        

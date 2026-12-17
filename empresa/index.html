@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>empresa embroidery</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f3e9;
+            color: #333333;
+        }
+        header {
+            background-color: #591e2c;
+            color: #e8c88b;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header img {
+            width: 100px;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            margin: 10px;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            font-style: italic;
+        }
+        nav {
+            background-color: #39131d;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #e8c88b;
+            text-decoration: none;
+            padding: 18px 25px;
+        }
+
+        nav a:hover {
+            background-color: #591e2c;
+            color: white;
+        }
+        .portada {
+            background-image: linear-gradient(
+                rgba(0, 0, 0, 0.5),
+                rgba(0, 0, 0, 0.5)
+            ), url("img/hilos.jpg");
+
+            background-size: cover;
+            background-position: center;
+            min-height: 450px;
+            padding: 30px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            text-align: center;
+        }
+
+        .portada h2 {
+            font-family: Georgia, serif;
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .portada p {
+            font-size: 20px;
+            max-width: 700px;
+        }
+
+        .boton {
+            background-color: #591e2c;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .boton:hover {
+            background-color: #b89755;
+        }
+        .nosotros {
+            padding: 50px 10%;
+            text-align: center;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            color: #591e2c;
+            font-size: 32px;
+        }
+        .portada h2 {
+            color: white;
+        }
+        .nosotros p {
+            line-height: 1.8;
+        }
+        .caracteristicas {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px 8% 60px;
+        }
+        .tarjeta {
+            background-color: white;
+            width: 300px;
+            padding: 25px;
+            text-align: center;
+            border-top: 4px solid #b89755;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px #00000015;
+        }
+        .tarjeta h3 {
+            color: #591e2c;
+        }
+
+        .tarjeta p {
+            line-height: 1.6;
+        }
+        .tradicion {
+            background-color: #eee3d0;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding: 50px 10%;
+        }
+        .tradicion img {
+            width: 400px;
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        .tradicion div {
+            flex: 1;
+            min-width: 250px;
+            line-height: 1.8;
+        }
+        footer {
+            background-color: #39131d;
+            color: #e8c88b;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagenes/logo.png" alt="Logo de la empresa">
+        <h1>HILOS DE TRADICIÓN</h1>
+        <p>El arte de bordar nuestra historia</p>
+    </header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="catalogo.html">Catálogo</a>
+    </nav>
+    <main>
+        <section class="portada">
+            <h2>Cada hilo cuenta una historia</h2>
+            <p>
+                Hilos que dan vida al arte, la tradición
+                y la pasión de los Caballos del Vino.
+            </p>
+            <a href="catalogo.html" class="boton">
+                Descubre nuestro catálogo
+            </a>
+        </section>
+
+        <section class="nosotros">
+            <h2>Sobre nosotros</h2>
+            <p>
+                Somos una empresa especializada en la
+                distribución de hilos de costura y bordado
+                para la elaboración de los mantos de los
+                Caballos del Vino de Caravaca de la Cruz.
+            </p>
+            <p>
+                Nuestro objetivo es ofrecer materiales de
+                calidad que permitan a los bordadores dar
+                vida a auténticas obras de arte, manteniendo
+                viva nuestra tradición.
+            </p>
+            <h2>Nuestra esencia</h2>
+        </section>
+
+        <section class="caracteristicas">
+            <article class="tarjeta">
+                <h3>Calidad</h3>
+                <p>
+                    Hilos seleccionados para conseguir
+                    acabados precisos, resistentes y llenos
+                    de color.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Tradición</h3>
+                <p>
+                    Comprometidos con el arte del bordado
+                    y la historia de los Caballos del Vino.
+                </p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>Variedad</h3>
+                <p>
+                    Una amplia gama de colores, materiales
+                    y tonalidades para cada creación.
+                </p>
+            </article>
+
+        </section>
+
+        <section class="tradicion">
+            <img src="imagenes/manto.jpg"
+                 alt="Bordado de un manto de los Caballos del Vino">
+
+            <div>
+                <h2>Mucho más que un hilo</h2>
+                <p>
+                    Detrás de cada manto hay meses de trabajo,
+                    dedicación, esfuerzo e ilusión. Cada puntada
+                    forma parte de una tradición que pasa de
+                    generación en generación.
+                </p>
+                <p>
+                    Queremos formar parte de esa historia,
+                    ofreciendo los materiales necesarios para
+                    transformar cada diseño en una obra de arte.
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Hilos de Tradición | Caravaca de la Cruz, Murcia</p>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

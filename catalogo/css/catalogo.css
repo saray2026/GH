@@ -1,0 +1,110 @@
+:root {
+    --principal: #c8102e;
+    --fondo: #f4f6f8;
+    --texto: #1f2937;
+    --radio: 12px;
+    --gap: 1.5rem;
+    --fondo_etiqueta: #fce8ec
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.5;
+}
+.cabecera {
+    padding: 2.5rem 1.5rem 1rem;
+    text-align: center;
+    background: var(--texto);
+    color: #fff;
+    border-bottom: 4px solid var(--principal);
+}
+.cabecera h1 {
+    font-size: 2rem;
+}
+.cabecera p {
+    color: #fff;
+    margin-top: .5rem;
+}
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--gap);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: var(--radio);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+    padding: 1rem;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.card h2 {
+    font-size: 1.1rem;
+    margin: .75rem 0 .25rem;
+}
+.categoria {
+    font-size: .85rem;
+    color: var(--principal);
+    background: var(--fondo_etiqueta);
+    font-weight: bold;
+    padding: .25rem .75rem;
+    border-radius: var(--radio);
+    margin-top: .5rem;
+}
+.precio {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--principal);
+    margin: .5rem 0 1rem;
+}
+.boton {
+    margin-top: auto;
+    padding: .6rem 1rem;
+    border-radius: 8px;
+    background: var(--principal);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+}
+@media (max-width: 1024px) {
+    .catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .catalogo {
+        grid-template-columns: 1fr;
+    }
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}
+.boton:focus-visible {
+    outline: 3px solid #111;
+    outline-offset: 2px
+}
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}
+.boton:hover {
+    background: var(--texto);
+}

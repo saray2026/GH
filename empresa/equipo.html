@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilos de tradicion / equipo</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f3e9;
+            color: #333333;
+        }
+        header {
+            background-color: #591e2c;
+            color: #e8c88b;
+            text-align: center;
+            padding: 30px;
+        }
+        header img {
+            width: 100px;
+        }
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            margin: 10px;
+            letter-spacing: 3px;
+        }
+        header p {
+            font-style: italic;
+        }
+        nav {
+            background-color: #39131d;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #e8c88b;
+            text-decoration: none;
+            padding: 18px 25px;
+        }
+        nav a:hover {
+            background-color: #591e2c;
+            color: white;
+        }
+        main {
+            padding: 40px 20px;
+        }
+        h2 {
+            font-family: Georgia, serif;
+            color: #591e2c;
+            text-align: center;
+            font-size: 35px;
+        }
+        .introduccion {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            text-align: center;
+            line-height: 1.8;
+        }
+        .equipo {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        .trabajador {
+            background-color: white;
+            width: 350px;
+            border-radius: 10px;
+            border-top: 4px solid #b89755;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 4px 10px #00000015;
+        }
+        .trabajador img {
+            width: 50%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .trabajador figure {
+            margin: 0;
+        }
+        .trabajador figcaption {
+            font-style: italic;
+            color: #777777;
+            font-size: 14px;
+            padding: 10px;
+        }
+        .informacion {
+            padding: 20px;
+        }
+        .informacion h3 {
+            font-family: Georgia, serif;
+            color: #591e2c;
+            font-size: 28px;
+            margin: 10px;
+        }
+        .informacion h4 {
+            color: #a38242;
+            font-size: 19px;
+        }
+        .informacion p {
+            line-height: 1.8;
+        }
+        .premio {
+            background-color: #f8f3e9;
+            color: #591e2c;
+            font-weight: bold;
+            padding: 12px;
+            border-radius: 5px;
+        }
+        .frase {
+            background-color: #eee3d0;
+            text-align: center;
+            padding: 35px;
+            margin-top: 50px;
+            border-radius: 10px;
+        }
+        .frase p {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-style: italic;
+            color: #591e2c;
+        }
+        .aviso {
+            text-align: center;
+            font-size: 12px;
+            color: #777777;
+        }
+        footer {
+            background-color: #39131d;
+            color: #e8c88b;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+<header>
+        <img src="imagenes/logo.png" alt="Logo de la empresa">
+        <h1>HILOS DE TRADICIÓN</h1>
+        <p>El arte de bordar nuestra historia</p>
+    </header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="ubicacion.html">Ubicación</a>
+        <a href="catalogo.html">Catálogo</a>
+    </nav>
+    <main>
+        <h2>Las manos que bordan nuestra historia</h2>
+        <p class="introduccion">
+            Detrás de cada manto de los Caballos del Vino
+            existen meses de esfuerzo, dedicación y pasión.
+            Nuestro equipo está formado por profesionales
+            comprometidos con el arte del bordado y con
+            una de las tradiciones más importantes de
+            Caravaca de la Cruz.
+        </p>
+        <section class="equipo">
+            <article class="trabajador">
+                <figure>
+                    <img src="imagenes/cabecico.jpg" alt="Ilustración de una bordadora trabajando">
+                    <figcaption>El arte del bordado artesanal</figcaption>
+                </figure>
+                <div class="informacion">
+                    <h3>María</h3>
+                    <h4>Peña Cabecico</h4>
+                    <p>
+                        Especializada en el bordado artesanal,
+                        María trabaja en la elaboración del
+                        manto de la Peña Cabecico, cuidando
+                        cada detalle y combinando diferentes
+                        técnicas de bordado.
+                    </p>
+                    <p>
+                        Su trabajo representa la pasión,
+                        el esfuerzo y la ilusión que hay
+                        detrás de cada puntada.
+                    </p>
+                    <p class="premio">
+                        Ganador del segundo bloque de mantos
+                        en 2025
+                    </p>
+                </div>
+            </article>
+            <article class="trabajador">
+                <figure>
+                    <img src="imagenes/minipua.jpg" alt="Ilustración de una bordadora trabajando">
+                    <figcaption>Experiencia y precisión en cada puntada</figcaption>
+                </figure>
+                <div class="informacion">
+                    <h3>Saray</h3>
+                    <h4>Peña Minipúa</h4>
+                    <p>
+                        Saray se dedica al bordado del
+                        manto de la Peña Minipúa, combinando
+                        la experiencia, la creatividad y
+                        la precisión en cada uno de sus trabajos.
+                    </p>
+                    <p>
+                        La Peña Minipúa lleva años formando
+                        parte del primer bloque de mantos,
+                        demostrando su compromiso con la
+                        calidad y la excelencia.
+                    </p>
+                    <p class="premio">
+                        Trayectoria consolidada en el primer bloque
+                    </p>
+                </div>
+            </article>
+            <article class="trabajador">
+                <figure>
+                    <img src="imagenes/universo.jpg" alt="Ilustración de una bordadora trabajando">
+                    <figcaption>Creatividad, talento y tradición</figcaption>
+                </figure>
+                <div class="informacion">
+                    <h3>Isabel</h3>
+                    <h4>Peña Universo</h4>
+                    <p>
+                        Isabel trabaja en la elaboración
+                        del manto de la Peña Universo,
+                        transformando cada diseño en una
+                        auténtica obra de arte mediante
+                        el bordado artesanal.
+                    </p>
+                    <p>
+                        Su dedicación refleja la importancia
+                        de la creatividad, la paciencia y
+                        la atención a los pequeños detalles.
+                    </p>
+                    <p class="premio">
+                        Ganador del primer bloque de mantos
+                        en 2025
+                    </p>
+                </div>
+            </article>
+        </section>
+        <section class="frase">
+            <p>
+                «No solo bordamos mantos, bordamos la
+                historia de todo un pueblo».
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Hilos de Tradición | Caravaca de la Cruz, Murcia</p>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+    </footer>    
+</body>
+</html>
